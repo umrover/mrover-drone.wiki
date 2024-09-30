@@ -22,6 +22,7 @@ Based on [PX4 Build Guide](https://docs.px4.io/main/en/ros2/user_guide#install-p
 **TODO**
 
 ### Manual Build
+Manual build process copied from the above link
 
 #### Build PX4
 ```
@@ -31,7 +32,7 @@ cd PX4-Autopilot/
 make px4_sitl
 ```
 
-#### Build uXRCE
+#### Build uXRCE-DDS-Agent
 ```
 cd ~/ros2_ws/src/mrover_drone/deps/Micro-XRCE-DDS-Agent
 mkdir build
