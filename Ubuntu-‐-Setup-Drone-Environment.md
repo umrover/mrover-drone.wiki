@@ -42,3 +42,24 @@ make
 sudo make install
 sudo ldconfig /usr/local/lib
 ```
+
+## Test Installation
+
+Start by running the DDS *agent*. In a new terminal, run:
+```
+MicroXRCEAgent udp4 -p 8888
+```
+
+This will start a MicroXRCE DDS agent on port 8888.
+
+We can now start the PX4-sitl ("software in the loop") simulator.
+
+This will start a uXRCe-DDS *client* automatically on localhost port 8888.
+
+In a new terminal, run the following command:
+```
+cd ~/ros2_ws/src/mrover_drone/deps/PX4-Autopilot
+make px4_sitl gz_x500
+```
+
+You should now see output in the DDS agent terminal, and Gazebo should launch.
