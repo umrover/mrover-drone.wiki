@@ -1,0 +1,43 @@
+## Clone Drone Repository
+```
+mrover
+cd ../
+```
+Running `pwd` should tell you you're in the folder `ros2_ws/src`
+
+After confirming this, clone the repository:
+```
+git clone git@github.com:umrover/mrover-drone.git --recurse-submodules mrover_drone
+```
+
+If submodules / dependencies change:
+```
+git submodule update --recursive
+```
+
+## Build Dependencies
+Based on [PX4 Build Guide](https://docs.px4.io/main/en/ros2/user_guide#install-px4)
+
+### With Build Script
+**TODO**
+
+### Manual Build
+
+#### Build PX4
+```
+cd ~/ros2_ws/src/mrover_drone/deps/
+bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
+cd PX4-Autopilot/
+make px4_sitl
+```
+
+#### Build uXRCE
+```
+cd ~/ros2_ws/src/mrover_drone/deps/Micro-XRCE-DDS-Agent
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+sudo ldconfig /usr/local/lib
+```
