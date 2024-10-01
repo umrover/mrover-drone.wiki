@@ -29,7 +29,7 @@ cd ~/ros2_ws
 rosdep install --from-paths src --ignore-src -r -y
 ```
 
-## Build Dependencies
+## Build External Dependencies
 Based on [PX4 Build Guide](https://docs.px4.io/main/en/ros2/user_guide#install-px4)
 
 ### With Build Script
@@ -75,5 +75,14 @@ In a new terminal, run the following command:
 cd ~/ros2_ws/src/mrover_drone/deps/PX4-Autopilot
 make px4_sitl gz_x500
 ```
-
 You should now see output in the DDS agent terminal, and Gazebo should launch.
+
+## Install MAVROS
+[MAVROS GitHub](https://github.com/mavlink/mavros/blob/master/mavros/README.md)
+
+MAVROS should be added by rosdep. However, you must run the following to download a required dataset:
+This can happen in any folder. Do not add the file to source control
+```
+wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh
+./install_geographiclib_datasets.sh
+```
