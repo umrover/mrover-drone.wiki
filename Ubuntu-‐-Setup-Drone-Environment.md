@@ -25,6 +25,7 @@ rosdep update
 
 Install Dependencies:
 ```
+cd ~/ros2_ws
 rosdep install --from-paths src --ignore-src -r -y
 ```
 
