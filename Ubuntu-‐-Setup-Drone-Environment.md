@@ -84,5 +84,5 @@ MAVROS should be added by rosdep. However, you must run the following to downloa
 ```
 cd ~/ros2_ws/src/mrover_drone
 chmod +x ./scripts/install_geographiclib_datasets.sh
-./scripts/install_geographiclib_datasets.sh
+sudo ./scripts/install_geographiclib_datasets.sh
 ```
