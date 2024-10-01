@@ -81,7 +81,6 @@ You should now see output in the DDS agent terminal, and Gazebo should launch.
 [MAVROS GitHub](https://github.com/mavlink/mavros/blob/master/mavros/README.md)
 
 MAVROS should be added by rosdep. However, you must run the following to download a required dataset:
-This can happen in any folder. Do not add the file to source control
 ```
 cd ~/ros2_ws/src/mrover_drone
 chmod +x ./scripts/install_geographiclib_datasets.sh
