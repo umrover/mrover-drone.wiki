@@ -50,6 +50,14 @@ iv. Type `ATS3=10` - This will set the network ID to 10. By using a non-standard
 
 v. Type `AT&W` to write the current parameters to EEPROM
 
+vi. Type `ATO` to exit AT mode
+
+4. Ensure Parameters Have Been Implemented
+
+i. Repeat the above steps for the other modem(s)-- they must all have the same network ID to function correctly
+
+5. Test Connection
+
 
 
 
