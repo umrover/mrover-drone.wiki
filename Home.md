@@ -7,5 +7,5 @@
 
 
 ## Hardware Documentation
-[900ux Radio] (https://github.com/umrover/mrover-drone/wiki/900ux-Radio-Documentation)
+[900ux Radio](https://github.com/umrover/mrover-drone/wiki/900ux-Radio-Documentation)
 
