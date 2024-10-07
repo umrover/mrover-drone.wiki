@@ -25,9 +25,9 @@ See the **Sofware Manual** link for more documentation.
 
     List all active connections:
 
-`
+'''
 cat /dev/* | grep COM
-`
+'''
 
     If it is not obvious, try unplugging the modem, running the command, then plugging it back in and rerunning it. There should be a new device, which is the modem.
 
@@ -37,9 +37,9 @@ cat /dev/* | grep COM
 
     57600 baud rate, no parity, 8 data bits, 1 stop bit
 
-`
+'''
 screen /dev/<device_name> 57600
-`
+'''
 
 3. Configure Using AT&M
 
