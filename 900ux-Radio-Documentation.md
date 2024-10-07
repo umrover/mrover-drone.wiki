@@ -62,6 +62,13 @@ See the **Sofware Manual** link for more documentation.
 5. Test Connection
 
 
+## Connecting to 6C Controller
+
+
+
+## Connecting to QGroundControl
+
+
 
 
 
