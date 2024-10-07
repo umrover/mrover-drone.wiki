@@ -37,9 +37,9 @@ See the **Sofware Manual** link for more documentation.
 
     57600 baud rate, no parity, 8 data bits, 1 stop bit
 
-'''
-screen /dev/<device_name> 57600
-'''
+    ```
+    screen /dev/<device_name> 57600
+    ```
 
 3. Configure Using AT&M
 
