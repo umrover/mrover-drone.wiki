@@ -29,8 +29,7 @@ See the **Sofware Manual** link for more documentation.
 cat /dev/* | grep COM
 '''
 
-    If it is not obvious, try unplugging the modem, running the command, then plugging it back in and rerunning it. There should be a new device, which is the modem.
-
+    
 
     ii. Connect Over Serial
     Default Configuration Settings:
