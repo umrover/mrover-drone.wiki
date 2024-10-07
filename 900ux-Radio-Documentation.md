@@ -21,18 +21,19 @@ See the **Sofware Manual** link for more documentation.
 
 2. Connect to the Radio
 
-i. Determine the device COM port
+    i. Determine the device COM port
 
-List all active connections:
+    List all active connections:
 ```
 cat /dev/* | grep COM
 ```
-If it is not obvious, try unplugging the modem, running the command, then plugging it back in and rerunning it. There should be a new device, which is the modem.
+    If it is not obvious, try unplugging the modem, running the command, then plugging it back in and rerunning it. There should be a new device, which is the modem.
 
 
-ii. Connect Over Serial
-Default Configuration Settings:
-57600 baud rate, no parity, 8 data bits, 1 stop bit
+    ii. Connect Over Serial
+    Default Configuration Settings:
+
+    57600 baud rate, no parity, 8 data bits, 1 stop bit
 
 ```
 screen /dev/<device_name> 57600
@@ -40,21 +41,21 @@ screen /dev/<device_name> 57600
 
 3. Configure Using AT&M
 
-i. Type `+++` to enter AT mode
+    i. Type `+++` to enter AT mode
 
-ii. Type `ATI` to list the current firmware version. Ensure it is up to date.
+    ii. Type `ATI` to list the current firmware version. Ensure it is up to date.
 
-iii. Type `ATS3?` - This will display the currently set up network ID. It defaults to 25.
+    iii. Type `ATS3?` - This will display the currently set up network ID. It defaults to 25.
 
-iv. Type `ATS3=10` - This will set the network ID to 10. By using a non-standard value, we reduce the risk of interference if another team is also using this type of radio.
+    iv. Type `ATS3=10` - This will set the network ID to 10. By using a non-standard value, we reduce the risk of interference if another team is also using this type of radio.
 
-v. Type `AT&W` to write the current parameters to EEPROM
+    v. Type `AT&W` to write the current parameters to EEPROM
 
-vi. Type `ATO` to exit AT mode
+    vi. Type `ATO` to exit AT mode
 
 4. Ensure Parameters Have Been Implemented
 
-i. Repeat the above steps for the other modem(s)-- they must all have the same network ID to function correctly
+    i. Repeat the above steps for the other modem(s)-- they must all have the same network ID to function correctly
 
 5. Test Connection
 
