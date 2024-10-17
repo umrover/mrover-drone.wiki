@@ -26,7 +26,7 @@ See the **Sofware Manual** link for more documentation.
     List all active connections:
 
     ```
-    cat /dev/* | grep COM
+    ls /dev | grep gpiochip0
     ```
     If it is not obvious, try unplugging the modem, running the command, then plugging it back in and rerunning it. There should be a new device, which is the modem.
 
@@ -40,6 +40,11 @@ See the **Sofware Manual** link for more documentation.
     ```
     screen /dev/<device_name> 57600
     ```
+
+    **Note: If screen is not installed, install it with:**
+    ```
+    sudu apt install screen
+    ````
 
 3. Configure Using AT&M
 
