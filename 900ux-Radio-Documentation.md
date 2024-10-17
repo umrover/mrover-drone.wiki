@@ -76,7 +76,9 @@ See the **Sofware Manual** link for more documentation.
 
     iii. Plug the ground-side transmitter into the basestation computer as before.
 
+    iv. Once both are power on, you should see a solid green light, and a blinking red light on both modems.
 
+    v. Launch QGroundControl (On current drone laptop: `./Documents/QGroundControl.AppImage` and verify the connection
 
 
 
