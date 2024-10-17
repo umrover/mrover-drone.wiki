@@ -26,9 +26,10 @@ See the **Sofware Manual** link for more documentation.
     List all active connections:
 
     ```
-    ls /dev | grep gpiochip0
+    ls /dev | grep ttyUSB
     ```
-    If it is not obvious, try unplugging the modem, running the command, then plugging it back in and rerunning it. There should be a new device, which is the modem.
+
+    If it is not obvious, try unplugging the modem, running the command, then plugging it back in and rerunning it. There should be a new device, which is the modem. The first time we did this, the device name was *ttyUSB0*.
 
 
     ii. Connect Over Serial
@@ -43,10 +44,11 @@ See the **Sofware Manual** link for more documentation.
 
     **Note: If screen is not installed, install it with:**
     ```
-    sudu apt install screen
+    sudo apt install screen
     ````
 
 3. Configure Using AT&M
+    Upon successful connection, you should be greeted with a blank screen.
 
     i. Type `+++` to enter AT mode
 
@@ -66,12 +68,17 @@ See the **Sofware Manual** link for more documentation.
 
 5. Test Connection
 
+    i. Power on the drone by connecting a battery
 
-## Connecting to 6C Controller
+    ii. Plug the air-side transmitter into the telemetry-1 port of the Pixhawk using the provided cable. It should be attached to the bottom row of the transmitter pins as shown below.
 
+![IMG_7716](https://github.com/user-attachments/assets/3e187f0f-62e6-4059-89cc-6ce70440ae14)
 
+    iii. Plug the ground-side transmitter into the basestation computer as before.
 
-## Connecting to QGroundControl
+    iv. Once both are power on, you should see a solid green light, and a blinking red light on both modems.
+
+    v. Launch QGroundControl (On current drone laptop: './Documents/QGroundControl.AppImage' and verify the connection
 
 
 
