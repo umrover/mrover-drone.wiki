@@ -74,6 +74,7 @@ See the **Sofware Manual** link for more documentation.
 
 <img width="305" alt="Image Showing FTDI Cable Connection" src="https://github.com/user-attachments/assets/3e187f0f-62e6-4059-89cc-6ce70440ae14">
 
+    iii. Plug the ground-side transmitter into the basestation computer as before.
 
 
 
