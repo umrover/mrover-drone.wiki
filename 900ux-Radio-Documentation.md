@@ -70,13 +70,10 @@ See the **Sofware Manual** link for more documentation.
 
     i. Power on the drone by connecting a battery
 
-    ii. Plug the air-side transmitter into the telemetry-1 port of the Pixhawk using the provided cable. It should be attached to the bottom row of the transmitter pins as shown below.
+    ii. Plug the air-side transmitter into the TELEM1 port of the Pixhawk using the provided cable. It should be attached to the bottom row of the transmitter pins as shown below.
 
 <img width="305" alt="Image Showing FTDI Cable Connection" src="https://github.com/user-attachments/assets/3e187f0f-62e6-4059-89cc-6ce70440ae14">
 
-    iii. Plug the ground-side transmitter into the basestation computer as before.
-
-    iv. Once both are power on, you should see a solid green light, and a blinking red light on both modems.
 
 
 
