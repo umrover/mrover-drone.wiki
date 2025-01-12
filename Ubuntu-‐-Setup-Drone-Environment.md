@@ -91,3 +91,9 @@ cd ~/ros2_ws/src/mrover_drone
 chmod +x ./scripts/install_geographiclib_datasets.sh
 sudo ./scripts/install_geographiclib_datasets.sh
 ```
+
+## Last Steps / Final Configuration
+Add the following to your ~/.zshrc file: (nano ~/.zshrc)
+```
+alias drone="cd ~/ros2_ws/src/mrover_drone"
+```
