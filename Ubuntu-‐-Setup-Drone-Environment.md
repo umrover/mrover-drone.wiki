@@ -29,6 +29,11 @@ cd ~/ros2_ws
 rosdep install --from-paths src --ignore-src -r -y
 ```
 
+If this fails, try:
+```
+sudo apt upgrade && sudo apt update
+```
+
 ## Build External Dependencies
 Based on [PX4 Build Guide](https://docs.px4.io/main/en/ros2/user_guide#install-px4)
 
