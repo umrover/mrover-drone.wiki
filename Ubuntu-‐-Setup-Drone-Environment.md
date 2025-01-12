@@ -51,6 +51,11 @@ cd PX4-Autopilot/
 make px4_sitl
 ```
 
+If this doesn't work, install the following python dependencies:
+```
+pip3 install --user pyros-genmsg jsonschema kconfiglib
+```
+
 #### Build uXRCE-DDS-Agent
 ```
 cd ~/ros2_ws/src/mrover_drone/deps/Micro-XRCE-DDS-Agent
