@@ -102,6 +102,23 @@ ROS messages and services that reflect the PX4 uORB topics.
 
 As of Jan. 13th there was a build issue (https://github.com/PX4/PX4-Autopilot/issues/23736). The fix seems to have been included in the 1.15 release, but if using an older one you can manually edit the build file and remove the errant comment on line 719 as specified in the bug report.
 
+Build this package (using colcon):
+```
+cd ~/ros2_ws
+colcon build --packages-select px4_msgs
+```
+
+### ROS2_PX4 Interface Library
+(Link to Library)[https://docs.px4.io/main/en/ros2/px4_ros2_interface_lib.html]
+
+This is a (relatively new) way to interface between ROS2 and PX4 which takes advantage of a shared data distribution layer.
+
+Build this package (using colcon):
+```
+cd ~/ros2_ws
+colcon build --packages-select px4_ros2_cpp
+```
+
 ## Last Steps / Final Configuration
 Add the following to your ~/.zshrc file: (nano ~/.zshrc)
 ```
