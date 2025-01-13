@@ -97,6 +97,11 @@ chmod +x ./scripts/install_geographiclib_datasets.sh
 sudo ./scripts/install_geographiclib_datasets.sh
 ```
 
+### PX4_MSGS
+ROS messages and services that reflect the PX4 uORB topics.
+
+As of Jan. 13th there was a build issue (https://github.com/PX4/PX4-Autopilot/issues/23736). The fix seems to have been included in the 1.15 release, but if using an older one you can manually edit the build file and remove the errant comment on line 719 as specified in the bug report.
+
 ## Last Steps / Final Configuration
 Add the following to your ~/.zshrc file: (nano ~/.zshrc)
 ```
