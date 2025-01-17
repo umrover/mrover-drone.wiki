@@ -32,3 +32,4 @@ Now, side by side, run:
 ros2 topic echo /mavros/global_position/global
 ros2 topic echo /fmu/out/vehicle_global_position
 ```
+You should see two different data formats, but if you check the latitude and longitude they should be the same.
