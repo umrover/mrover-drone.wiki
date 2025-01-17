@@ -1,0 +1,28 @@
+# Full Development Environment Startup
+This is a tutorial and explanation on how to bringup the development environment from scratch.
+
+1. Start the uXRCE-Agent
+This reflects the 'airside' code. It starts a MicroXRCe instance listening on port 8888 (default)
+```
+MicroXRCEAgent udp4 -p 8888
+```
+
+2. Start the PX4-Sitl simulator
+This is a software in the loop simulation of the code that will actually run on the PX4 flight controller. 
+In the PX4-Autopilot dependency folder:
+```
+make px4_sitl gz_x500
+```
+
+3. Connect mavros
+This reflects how the groundstation code will interact with PX4. Fcu_url is the address of the flight controller.
+Because we are running the software simulator locally, its the loopback address (127.0.0.1) at the default port of 14557.
+```
+ros2 launch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
+```
+
+To make sure everything is working as expected, run:
+```
+ros2 topic echo
+```
+You should see a series of topics prepended with 'mavros' and some with 'fmu'.
