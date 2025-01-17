@@ -109,7 +109,7 @@ colcon build --packages-select px4_msgs
 ```
 
 ### ROS2_PX4 Interface Library
-(Link to Library)[https://docs.px4.io/main/en/ros2/px4_ros2_interface_lib.html]
+[Link to Library](https://docs.px4.io/main/en/ros2/px4_ros2_interface_lib.html)
 
 This is a (relatively new) way to interface between ROS2 and PX4 which takes advantage of a shared data distribution layer.
 
