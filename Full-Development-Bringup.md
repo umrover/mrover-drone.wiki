@@ -1,5 +1,5 @@
 # Full Development Environment Startup
-This is a tutorial and explanation on how to bringup the development environment from scratch.
+This is a tutorial and explanation on how to bringup the development environment from scratch. The following commands must be run in 3 different terminals.
 
 1. Start the uXRCE-Agent
 This reflects the 'airside' code. It starts a MicroXRCe instance listening on port 8888 (default)
@@ -23,6 +23,12 @@ ros2 launch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 
 To make sure everything is working as expected, run:
 ```
-ros2 topic echo
+ros2 topic list
 ```
 You should see a series of topics prepended with 'mavros' and some with 'fmu'.
+
+Now, side by side, run:
+```
+ros2 topic echo /mavros/global_position/global
+ros2 topic echo /fmu/out/vehicle_global_position
+```
