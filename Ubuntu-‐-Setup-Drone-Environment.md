@@ -53,7 +53,7 @@ make px4_sitl
 
 If this doesn't work, install the following python dependencies:
 ```
-pip3 install --user pyros-genmsg jsonschema kconfiglib
+pip3 install --user pyros-genmsg jsonschema kconfiglib future
 ```
 
 #### Build uXRCE-DDS-Agent
