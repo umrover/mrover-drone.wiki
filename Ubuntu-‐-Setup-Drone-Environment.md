@@ -96,6 +96,11 @@ cd ~/ros2_ws/src/mrover_drone
 chmod +x ./scripts/install_geographiclib_datasets.sh
 sudo ./scripts/install_geographiclib_datasets.sh
 ```
+If this refuses to download, do:
+```
+cd ../..
+rosdep install --from-paths src --ignore-src -r -y
+```
 
 ### PX4_MSGS
 ROS messages and services that reflect the PX4 uORB topics.
