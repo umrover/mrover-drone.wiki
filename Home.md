@@ -1,9 +1,9 @@
 # Mrover Drone
 
+## Setup
+[Ubuntu Environment Setup](https://github.com/umrover/mrover-drone/wiki/Ubuntu-%E2%80%90-Setup-Drone-Environment)
 
 ## Software Documentation
-[Ubuntu Environment Configuration](https://github.com/umrover/mrover-drone/wiki/Ubuntu-%E2%80%90-Setup-Drone-Environment)
-
 [Development Software Bringup](https://github.com/umrover/mrover-drone/wiki/Full-Development-Bringup)
 
 
