@@ -1,13 +1,10 @@
 # Mrover Drone
 
-## Setup
-[Ubuntu Environment Setup](https://github.com/umrover/mrover-drone/wiki/Ubuntu-%E2%80%90-Setup-Drone-Environment)
+## Software Setup
+[Software install instructions](https://github.com/umrover/mrover-drone/wiki/Ubuntu-%E2%80%90-Setup-Drone-Environment)
 
 ## Software Documentation
 [Development Software Bringup](https://github.com/umrover/mrover-drone/wiki/Full-Development-Bringup)
-
-
-
 
 ## Hardware Documentation
 [900ux Radio](https://github.com/umrover/mrover-drone/wiki/900ux-Radio-Documentation)
