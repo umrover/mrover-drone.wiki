@@ -1,1 +1,0 @@
-# Drone Software Communications Structure
