@@ -75,6 +75,8 @@ sudo ldconfig /usr/local/lib
 
 Start by running the DDS *agent*. In a new terminal, run:
 ```
+cd ~/ros2_ws/src/mrover_drone/deps/PX4-Autopilot
+source /opt/ros/humble/setup.zsh
 MicroXRCEAgent udp4 -p 8888
 ```
 
