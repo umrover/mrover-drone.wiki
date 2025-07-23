@@ -1,6 +1,10 @@
 ## Install mrover-ros2 repo
 Follow [these instructions](https://github.com/umrover/mrover-ros2/wiki/2.-Install-ROS#install-ros-natively).
 
+We still need one more package:
+```
+sudo apt install ros-dev-tools
+```
 ## Clone Drone Repository
 ```
 mrover
