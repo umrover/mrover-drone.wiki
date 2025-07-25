@@ -1,1 +1,0 @@
-Nobody on drone has access to an Apple Silicon machine. You are welcome to try install all of the necessary software, but I would prefer if you use the drone laptop.
