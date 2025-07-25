@@ -18,8 +18,8 @@ source /opt/ros/humble/setup.zsh
 make px4_sitl gz_x500
 ```
 
-**TODO: Do we need this anymore?**
-3. Connect mavros
+
+2a. [If testing base-station code] Connect mavros
 This reflects how the groundstation code will interact with PX4. Fcu_url is the address of the flight controller.
 Because we are running the software simulator locally, its the loopback address (127.0.0.1) at the default port of 14557.
 ```
@@ -28,14 +28,29 @@ source /opt/ros/humble/setup.zsh
 ros2 launch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 ```
 
-4. Start QGroundControl
+3. Start QGroundControl
+```
+./QGroundControl-x86_64.AppImage
+```
 
-5. Take off
-6. Run drone
+5. Take off in QGroundControl
+
+6. Build drone code
+
+```
+cd ~/ros2_ws/src/mrover_drone/
+source /opt/ros/humble/setup.zsh
+colcon build --packages-select drone drone-gs drone-fc --symlink-install
+```
+
+7. Run demo
 ```
 ros2 run drone setpoint_tracking_demo
 ```
-7. Launch setpoint-tracking
+Once the drone reaches 'Hold' mode, then choose the 'setpoint_tracking_demo' mode from the mode options. The drone should go in a square.
+
+### Checking for issues
+
 To make sure everything is working as expected, run:
 ```
 ros2 topic list
