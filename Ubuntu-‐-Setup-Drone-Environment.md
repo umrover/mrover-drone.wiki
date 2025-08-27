@@ -47,9 +47,6 @@ Follow [these instructions](https://docs.px4.io/main/en/dev_setup/dev_env_mac.ht
 ## Build External Dependencies
 Based on [PX4 Build Guide](https://docs.px4.io/main/en/ros2/user_guide#install-px4)
 
-### With Build Script
-**TODO**
-
 ### Manual Build
 Manual build process copied from the above link
 
@@ -77,6 +74,9 @@ make
 sudo make install
 sudo ldconfig /usr/local/lib
 ```
+
+#### Download QGroundControl
+Download the QGroundControl daily build from [this link](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/releases/daily_builds.html).
 
 ## Test Installation
 
