@@ -10,6 +10,8 @@ Welcome to MRover's Drone team. Remember to check out the Google Drive folder (E
 
 [Networking between ROS2 computers](https://github.com/umrover/mrover-drone/wiki/Multiple-Machine-ROS2-Networking-over-Wired-Connection)
 
-## Hardware Documentation
+## Hardware
 [900ux Radio](https://github.com/umrover/mrover-drone/wiki/900ux-Radio-Documentation)
 
+## Projects
+[Starter Projects 2024]
