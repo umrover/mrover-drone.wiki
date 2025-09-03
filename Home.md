@@ -14,4 +14,4 @@ Welcome to MRover's Drone team. Remember to check out the Google Drive folder (E
 [900ux Radio](https://github.com/umrover/mrover-drone/wiki/900ux-Radio-Documentation)
 
 ## Projects
-[Starter Projects 2024]
+[Starter Projects 2025-26](https://github.com/umrover/mrover-drone/wiki/Software-Starter-Project-2025%E2%80%9026)
