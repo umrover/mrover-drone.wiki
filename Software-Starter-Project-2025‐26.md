@@ -2,8 +2,19 @@
 
 This year, we are looking to develop capabilities for the drone to operate autonomously during the URC missions. The aim of the drone software starter project is to familiarize you with the key frameworks and software tools we will use to operate the drone and implement capability for autonomous flight. Once you have installed [all necessary software](https://github.com/umrover/mrover-drone/wiki/Ubuntu-%E2%80%90-Setup-Drone-Environment), proceed through the sections of this page to complete the starter project.
 
+## ROS2 Introduction
+
+ROS2 is a 'meta operating system' for robotics applications. The goal of ROS2 is to provide a set of tools and libraries to simplify the process of developing and running robotics software. Before beginning the starter project, work through the tutorials on the ROS2 website:
+1. Do the <b>CLI tools</b> tutorial to understand the basics of ROS2 and how to use it: [https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html). Skim over the 'Configuring environment' section, but do the rest thoroughly.
+2. Do the **C++ Publisher & Subscriber** tutorials: [https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
+
+These are the fundamentals of ROS2 - depending on what else you need in the future, it will probably be explained in those docs.
+
 ## Clone and create starter project branch
-Switch to the starter project branch:
+
+Once you have completed the ROS2 tutorials, move onto the starter project. Here we will create a ROS2 node that uses the PX4 libraries to move the drone around. The key idea is we define a PX4 'Mode' that simply specifies a control mechanism for the drone - in our case, our mode will fly the drone around in a pattern. Read more about PX4 and modes [here](https://docs.px4.io/main/en/ros2/px4_ros2_control_interface.html).
+
+After cloning the drone repo, switch to the starter project branch:
 ```
 git fetch
 git checkout starter-project
@@ -21,3 +32,12 @@ CMakeLists.txt
 src/starter_project_node.cpp
 launch/starter_project.launch.py
 ```
+
+## Testing the code
+
+Work through the [development environment bringup](https://github.com/umrover/mrover-drone/wiki/Full-Development-Bringup) to run your code. At step 7 (run demo), run:
+```
+ros2 run starter_project starter_project_node
+```
+
+Your drone should follow a pattern.
