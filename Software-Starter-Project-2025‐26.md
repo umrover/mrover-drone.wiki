@@ -8,7 +8,7 @@ ROS2 is a 'meta operating system' for robotics applications. The goal of ROS2 is
 1. Do the <b>CLI tools</b> tutorial to understand the basics of ROS2 and how to use it: [https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html). Skim over the 'Configuring environment' section, but do the rest thoroughly.
 2. Do the **C++ Publisher & Subscriber** tutorials: [https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
 
-These are the fundamentals of ROS2 - depending on what else you need in the future, it will probably be explained in those docs.
+These are the fundamentals of ROS2. The docs linked have many additional tutorials that cover pretty much anything you would ever do with ROS2, making them a fantastic resource.
 
 ## Clone and create starter project branch
 
