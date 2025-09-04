@@ -45,4 +45,4 @@ Work through the [development environment bringup](https://github.com/umrover/mr
 ros2 run starter_project starter_project_node
 ```
 
-Your drone should follow a pattern.
+Your drone should follow the pattern you defined.
