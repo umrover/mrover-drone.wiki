@@ -25,13 +25,18 @@ git checkout -b <your name>/starter-project
 ```
 
 ## Work through code
-The starter project code is in the `starter-project/` directory. In the following files there will be TODOs for you to complete:
-```
-package.xml
-CMakeLists.txt
-src/starter_project_node.cpp
-launch/starter_project.launch.py
-```
+The starter project code is in the `starter-project/` directory. 
+
+The main file for you to work on is `starter-project/src/starter_project_node.cpp`. Here you will create a PX4 flight mode node that is capable of commanding setpoints for the drone to follow. When you run this mode, a new flight mode will appear in QGroundControl called 'starter-project'. When you select this flight mode, the drone will fly in the pattern of setpoints you have defined. Read more about PX4 flight modes [here](https://docs.px4.io/main/en/ros2/px4_ros2_control_interface.html)
+
+Open `starter-project/src/starter_project_node.cpp` to start the project. There you will see a class that inherits from `px4_ros2::ModeBase` as opposed to the `rclcpp::Node` that is normally used when creating a ros2 node. You will edit the functions of this class.
+
+### 1. Define the setpoints for your drone to follow.
+Define a vector of `Eigen::Vector3f` to store setpoints for the drone. In the constructor, populate this vector of setpoints. These setpoints are relative to the drone's starting position and defined in meters.
+
+### 2. Complete TODOs
+The rest of the starter project involves creating the setpoint tracking demo, and to finish it, go through the sections marked TODO in `starter-project/src/starter_project_node.cpp`.
+
 
 ## Testing the code
 
