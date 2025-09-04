@@ -32,7 +32,7 @@ The main file for you to work on is `starter-project/src/starter_project_node.cp
 Open `starter-project/src/starter_project_node.cpp` to start the project. There you will see a class that inherits from `px4_ros2::ModeBase` as opposed to the `rclcpp::Node` that is normally used when creating a ros2 node. You will edit the functions of this class.
 
 ### 1. Define the setpoints for your drone to follow.
-Define a vector of `Eigen::Vector3f` to store setpoints for the drone. In the constructor, populate this vector of setpoints. These setpoints are relative to the drone's starting position and defined in meters.
+In the constructor, populate the `_setpoints` vector to define your own setpoints. These setpoints are relative to the drone's starting position and defined in meters. Come up with something creative and more interesting than just a square :)
 
 ### 2. Complete TODOs
 The rest of the starter project involves creating the setpoint tracking demo, and to finish it, go through the sections marked TODO in `starter-project/src/starter_project_node.cpp`.
