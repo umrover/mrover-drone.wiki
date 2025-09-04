@@ -19,7 +19,8 @@ make px4_sitl gz_x500
 ```
 
 
-2a. [If testing base-station code] Connect mavros
+2. b. [If testing base-station code] Connect mavros
+
 This reflects how the groundstation code will interact with PX4. Fcu_url is the address of the flight controller.
 Because we are running the software simulator locally, its the loopback address (127.0.0.1) at the default port of 14557.
 ```
