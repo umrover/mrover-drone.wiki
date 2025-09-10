@@ -46,8 +46,11 @@ Open a terminal and run:
 source /opt/ros/humble/setup.sh
 cd ~/ros2_ws/src/mrover_drone
 colcon build --packages-select starter-project --symlink-install
+source install/setup.zsh
 ```
 The program `colcon` builds all of your code, specifically the `starter-project` package (that you just worked on). The flag `--symlink-install` creates symbolic links to some of the installed files instead of copying them over, reducing space on your filesystem.
+
+The command `source install/setup.zsh` makes ROS2 aware of the packages we have just built. Do this whenever entering a new workspace.
 
 ## Testing the code
 
