@@ -40,9 +40,19 @@ Go through the sections marked TODO in `starter-project/src/starter_project_node
 ### 3. Complete `CMakeLists.txt`
 Finally, open `starter-project/src/CMakeLists.txt`. [CMake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html) is a very popular build tool for C++ that simplifies the process of compiling large pieces of software. It is used heavily in MRover. In the `CMakeLists.txt`, there are two TODOs for you to add dependencies. However, read through the rest of the file to see how it works.
 
+## Building the code
+Open a terminal and run:
+```
+source /opt/ros/humble/setup.sh
+cd ~/ros2_ws/src/mrover_drone
+colcon build --packages-select starter-project --symlink-install
+```
+The program `colcon` builds all of your code, specifically the `starter-project` package (that you just worked on). The flag `--symlink-install` creates symbolic links to some of the installed files instead of copying them over, reducing space on your filesystem.
+
 ## Testing the code
 
-Work through the [development environment bringup](https://github.com/umrover/mrover-drone/wiki/Full-Development-Bringup) to run your code. At step 7 (run demo), run:
+
+Work through the [development environment bringup](https://github.com/umrover/mrover-drone/wiki/Full-Development-Bringup) to run your code. Ignore step 6 to build the code. At step 7 (run demo), run:
 ```
 ros2 run starter_project starter_project_node
 ```
