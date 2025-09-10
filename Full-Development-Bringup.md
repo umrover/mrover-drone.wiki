@@ -1,5 +1,5 @@
 # Full Development Environment Startup
-This is a tutorial and explanation on how to bringup the development environment from scratch. The following commands must be run in 3 different terminals.
+This is a tutorial and explanation on how to bringup the development environment from scratch. The following commands must be run in 3 different terminals. Note: if you use a different shell other than zsh, replace the `source /opt/ros/humble/setup.zsh` commands with `source /opt/ros/humble/setup.sh`.
 
 1. Start the uXRCE-Agent
 This reflects the 'airside' code. It starts a MicroXRCe instance listening on port 8888 (default)
