@@ -35,7 +35,7 @@ Open `starter-project/src/starter_project_node.cpp` to start the project. There 
 In the constructor, populate the `_setpoints` vector to define your own setpoints. These setpoints are relative to the drone's starting position and defined in meters. Come up with something creative and more interesting than just a square :)
 
 ### 2. Complete TODOs
-The rest of the starter project involves creating the setpoint tracking demo, and to finish it, go through the sections marked TODO in `starter-project/src/starter_project_node.cpp`.
+The rest of the starter project involves creating the setpoint tracking demo, and to finish it, go through the sections marked TODO in `starter-project/src/starter_project_node.cpp`. At times, you might have to find out what a function does and its argument, or what a particular type does. Look into the documentation for the PX4-ROS2 interface [at this page](https://auterion.github.io/px4-ros2-interface-lib/index.html). Many times during this year, you will have to familiarize yourself with new documentation for any libraries we use, and I want you to build your skills understanding documentation through this process.
 
 
 ## Testing the code
