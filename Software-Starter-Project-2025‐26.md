@@ -34,9 +34,11 @@ Open `starter-project/src/starter_project_node.cpp` to start the project. There 
 ### 1. Define the setpoints for your drone to follow.
 In the constructor, populate the `_setpoints` vector to define your own setpoints. These setpoints are relative to the drone's starting position and defined in meters. Come up with something creative and more interesting than just a square :)
 
-### 2. Complete TODOs
-The rest of the starter project involves creating the setpoint tracking demo, and to finish it, go through the sections marked TODO in `starter-project/src/starter_project_node.cpp`. At times, you might have to find out what a function does and its argument, or what a particular type does. Look into the documentation for the PX4-ROS2 interface [at this page](https://auterion.github.io/px4-ros2-interface-lib/index.html). Many times during this year, you will have to familiarize yourself with new documentation for any libraries we use, and I want you to build your skills understanding documentation through this process.
+### 2. Complete `starter_project_node.cpp`
+Go through the sections marked TODO in `starter-project/src/starter_project_node.cpp`. At times, you might have to find out what a function does and its argument, or what a particular type does. Look into the documentation for the PX4-ROS2 interface [at this page](https://auterion.github.io/px4-ros2-interface-lib/index.html). Many times during this year, you will have to familiarize yourself with new documentation for any libraries we use, and I want you to build your skills understanding documentation through this process.
 
+### 3. Complete `CMakeLists.txt`
+Finally, open `starter-project/src/CMakeLists.txt`. [CMake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html) is a very popular build tool for C++ that simplifies the process of compiling large pieces of software. It is used heavily in MRover. In the `CMakeLists.txt`, there are two TODOs for you to add dependencies. However, read through the rest of the file to see how it works.
 
 ## Testing the code
 
