@@ -12,7 +12,7 @@ These are the fundamentals of ROS2. The docs linked have many additional tutoria
 
 ## Clone and create starter project branch
 
-Once you have completed the ROS2 tutorials, move onto the starter project. Here we will create a ROS2 node that uses the PX4 libraries to move the drone around. The key idea is we define a PX4 'Mode' that simply specifies a control mechanism for the drone - in our case, our mode will fly the drone around in a pattern. Read more about PX4 and modes [here](https://docs.px4.io/main/en/ros2/px4_ros2_control_interface.html).
+Once you have completed the ROS2 tutorials, move onto the starter project. Here we will create a ROS2 node that uses the PX4 libraries to move the drone around. The key idea is we define a PX4 'Mode' that simply specifies a control mechanism for the drone. Examples of PX4 modes are 'takeoff' (which makes the drone take off) or 'hold' (which keeps the drone in its current position). In our case, our mode will fly the drone around in a pattern. Read more about PX4 and modes [here](https://docs.px4.io/main/en/ros2/px4_ros2_control_interface.html).
 
 After cloning the drone repo, switch to the starter project branch:
 ```
