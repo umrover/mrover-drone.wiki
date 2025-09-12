@@ -1,5 +1,5 @@
-## Install mrover-ros2 repo
-Follow [these instructions](https://github.com/umrover/mrover-ros2/wiki/2.-Install-ROS#install-ros-natively).
+## Install ROS2
+Follow [these instructions](https://github.com/umrover/mrover-ros2/wiki/2.-Install-ROS#install-ros-natively) to get the MRover ROS2 install done.
 
 We still need one more package:
 ```
