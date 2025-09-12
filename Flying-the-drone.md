@@ -29,6 +29,8 @@
 * Calibrate accelerometers.
 * Configure connection loss behavior.
 * Plug in X-box controller.
+
+## 3. Flying the drone
 * Select 'Position' flight mode.
 * When you see 'Ready to fly', click on the 'Ready to fly' text and click 'Arm'
 * After the propellers start spinning, you can go and fly!
