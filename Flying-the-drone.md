@@ -23,7 +23,12 @@
 * Plug in radio modem to laptop.
 * Open QGroundControl.
 * Plug in drone & FPV batteries.
-* Wait for GPS to turn green and appear in QGroundControl.
+* Drone GPS will flash blue, then red. Do not move the drone during this process.
+* Wait for GPS to turn green. It will appear in QGroundControl.
 * Calibrate sensors.
-* Calibrate controllers.
+* Calibrate accelerometers.
 * Configure connection loss behavior.
+* Plug in X-box controller.
+* Select 'Position' flight mode.
+* When you see 'Ready to fly', click on the 'Ready to fly' text and click 'Arm'
+* After the propellers start spinning, you can go and fly!
