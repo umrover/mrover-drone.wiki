@@ -22,13 +22,8 @@ If submodules / dependencies change:
 git submodule update --recursive
 ```
 
-## Initialize ROS2 Dependencies
+## Initialize ROS2 Dependencies (Non-MacOS only)
 [ROSDEP Wiki Page](https://wiki.ros.org/rosdep)
-If on Mac, install ROSDEP:
-```
-mrover
-pip install -U rosdep
-```
 
 Initialize ROSDEP:
 ```
