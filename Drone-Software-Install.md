@@ -54,7 +54,18 @@ Manual build process copied from the above link
 #### Build PX4
 ```
 cd ~/ros2_ws/src/mrover_drone/deps/
+```
+
+If on Ubuntu, run:
+```
 bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
+```
+If on Mac, run:
+```
+sh ./PX4-Autopilot/Tools/setup/macos.sh
+```
+Continue:
+```
 cd PX4-Autopilot/
 export CMAKE_POLICY_VERSION_MINIMUM=3.5
 make px4_sitl
