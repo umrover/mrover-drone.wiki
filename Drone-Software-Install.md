@@ -24,6 +24,12 @@ git submodule update --recursive
 
 ## Initialize ROS2 Dependencies
 [ROSDEP Wiki Page](https://wiki.ros.org/rosdep)
+If on Mac, install ROSDEP:
+```
+mrover
+pip install -U rosdep
+```
+
 Initialize ROSDEP:
 ```
 sudo rosdep init
