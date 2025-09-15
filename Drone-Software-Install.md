@@ -63,7 +63,10 @@ bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
 If on Mac, run:
 ```
 sh ./PX4-Autopilot/Tools/setup/macos.sh
+pip3 install ./PX4-Autopilot/Tools/setup/requirements.txt
 ```
+Ignore errors about not being able to do a '--user install'.
+
 Continue:
 ```
 cd PX4-Autopilot/
