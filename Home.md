@@ -1,6 +1,9 @@
 # Mrover Drone
 Welcome to MRover's Drone team. Remember to check out the Google Drive folder (ENGIN-MROVER->Software->Drone)
 
+## General
+[Resources](https://github.com/umrover/mrover-drone/wiki/Resources)
+
 ## Software
 [Drone System Architecture](https://github.com/umrover/mrover-drone/wiki/Drone-System-Architecture)
 
