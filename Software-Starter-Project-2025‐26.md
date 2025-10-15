@@ -57,7 +57,7 @@ The command `source install/setup.zsh` makes ROS2 aware of the packages we have 
 
 Work through the [development environment bringup](https://github.com/umrover/mrover-drone/wiki/Full-Development-Bringup) to run your code. Ignore step 6 to build the code. At step 7 (run demo), run:
 ```
-ros2 run starter_project starter_project_node
+ros2 run starter-project starter_project_node
 ```
 
 Your drone should follow the pattern you defined.
