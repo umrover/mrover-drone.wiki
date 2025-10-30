@@ -91,7 +91,11 @@ sudo ldconfig /usr/local/lib
 ```
 
 #### Download QGroundControl
-Download the QGroundControl daily build from [this link](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/releases/daily_builds.html).
+Download [QGroundControl v4.4.0-rc1](https://github.com/mavlink/qgroundcontrol/releases/download/v4.4.0rc1/QGroundControl.AppImage). Move to your desired folder, then make it an executable:
+
+```
+chmod +x QGroundControl.AppImage
+```
 
 ## Test Installation
 
