@@ -16,6 +16,16 @@ After confirming this, clone the repository:
 ```
 git clone git@github.com:umrover/mrover-drone.git --recurse-submodules mrover_drone && cd mrover_drone
 ```
+Run the following commands to ensure the dependencies are at the correct versions:
+```
+cd ~/ros2_ws/src/mrover_drone/deps
+cd PX4-Autopilot
+git checkout v1.15.4
+cd ../px4_msgs
+git checkout release/1.15
+cd ../px4-ros2-interface-lib
+git checkout 1.4.0
+```
 
 If submodules / dependencies change:
 ```
