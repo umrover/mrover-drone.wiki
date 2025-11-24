@@ -19,7 +19,7 @@ make px4_sitl gz_x500
 ```
 
 
-2. b. [If testing base-station code] Connect mavros
+3. [If testing base-station code] Connect mavros
 
 This reflects how the groundstation code will interact with PX4. Fcu_url is the address of the flight controller.
 Because we are running the software simulator locally, its the loopback address (127.0.0.1) at the default port of 14557.
@@ -29,7 +29,7 @@ source /opt/ros/humble/setup.zsh
 ros2 launch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 ```
 
-3. Start QGroundControl
+4. Start QGroundControl
 ```
 ./QGroundControl-x86_64.AppImage
 ```
