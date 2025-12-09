@@ -1,6 +1,6 @@
 # Drone Software Starter Project
 
-This year, we are looking to develop capabilities for the drone to operate autonomously during the URC missions. The aim of the drone software starter project is to familiarize you with the key frameworks and software tools we will use to operate the drone and implement capability for autonomous flight. Once you have installed [all necessary software](https://github.com/umrover/mrover-drone/wiki/Ubuntu-%E2%80%90-Setup-Drone-Environment), proceed through the sections of this page to complete the starter project.
+This year, we are looking to develop capabilities for the drone to operate autonomously during the URC missions. The aim of the drone software starter project is to familiarize you with the key frameworks and software tools we will use to operate the drone and implement capability for autonomous flight. Once you have installed [all necessary software](https://github.com/umrover/mrover-ros2/wiki/2.-Install-ROS), proceed through the sections of this page to complete the starter project.
 
 ## ROS2 Introduction
 
