@@ -1,5 +1,6 @@
 Docker enables running a different operating system environment in a container. In our case this allows you to run Ubuntu 22.04 with necessary ROS2 and PX4 dependencies even if your operating system does not support it.
 
+Before beginning these steps, install QGroundControl locally on your system: https://docs.qgroundcontrol.com/Stable_V5.0/en/qgc-user-guide/getting_started/download_and_install.html 
 ## Windows (WSL)
 1. In PowerShell, install WSL:
 ```
