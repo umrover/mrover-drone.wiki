@@ -45,3 +45,5 @@ mrover-drone  | (anon):12: character not in range
 docker compose -f docker/compose.yml exec -it mrover-drone /bin/zsh
 ```
 
+## MacOS
+Doesn't really work. Gazebo did not run with OpenGL. For X11 apps use XQuartz and enable network connections from remote clients. 
