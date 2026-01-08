@@ -20,7 +20,7 @@ git clone git@github.com:umrover/mrover-drone.git
 6. Set correct versions for dependencies:
 ```
 cd mrover-drone/deps
-cd ../px4_msgs
+cd px4_msgs
 git checkout release/1.15
 cd ../px4-ros2-interface-lib
 git checkout 1.4.0
