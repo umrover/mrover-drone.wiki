@@ -20,6 +20,11 @@ cd ~/ros2_ws/src/mrover_drone/
 source /opt/ros/humble/setup.zsh
 ros2 launch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 ```
+If you are running with the actual drone, run `ifconfig` to find the radio link's remote address. Then run:
+```
+ros2 launch mavros px4.launch fcu_url:="udp://localhost:14555@35.3.235.213:14550"
+```
+(assuming `35.3.235.213` is the remote address)
 
 ### Checking for issues
 
