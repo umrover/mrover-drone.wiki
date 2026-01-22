@@ -7,4 +7,5 @@ Getting started:
 
 1. Plug in capture card to HDMI port
 2. Identify video port corresponding to camera
+
 `ffplay -f v4l2 -framerate 60 -video_size 1280x720 /dev/videoX`
