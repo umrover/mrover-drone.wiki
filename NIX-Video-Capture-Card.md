@@ -7,7 +7,15 @@ https://www.amazon.com/dp/B07JLCJF96?maas=maas_adg_7D42C894F89C463AD3824DB1248FE
 
 1. Plug HDMI cable into NIX capture card HDMI OUT port, Plug other end of HDMI cable into laptop HDMI port.
 2. Plug FPV receiver into NIX capture card HDMI IN port.
-3. Identify video port corresponding to camera (/dev/video0, /dev/video1, ...) and verify that this command pops up a window of the drone FPV feed: `ffplay -f v4l2 -framerate 60 -video_size 1280x720 /dev/videoX`
+3. Install v4l2
+```
+sudo apt update
+sudo apt install v4l-utils
+```
+3. Identify video port corresponding to camera (/dev/video0, /dev/video1, ...) and verify that this command pops up a window of the drone FPV feed: 
+```
+ffplay -f v4l2 -framerate 60 -video_size 1280x720 /dev/videoX
+```
 
 
 
