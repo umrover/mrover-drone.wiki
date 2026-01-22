@@ -14,7 +14,7 @@ sudo apt install v4l-utils
 ```
 3. Identify video port corresponding to camera (/dev/video0, /dev/video1, ...) and verify that this command pops up a window of the drone FPV feed: 
 ```
-ffplay -f v4l2 -framerate 60 -video_size 1280x720 /dev/videoX
+ffplay -f v4l2 -framerate 60 -video_size 1920x1080 /dev/video4
 ```
 
 
