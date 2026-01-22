@@ -19,7 +19,7 @@ ffplay -f v4l2 -framerate 60 -video_size 1280x720 /dev/videoX
 
 
 
-# Sample code
+## Sample code for nodes using FPV feed
 
 Publisher
 ```
