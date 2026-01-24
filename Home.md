@@ -9,8 +9,6 @@ Welcome to MRover's Drone team. Remember to check out the Google Drive folder (E
 
 [Software install instructions](https://github.com/umrover/mrover-drone/wiki/Drone-Software-Install)
 
-[Experimental: Ubuntu VM in MacOS](https://github.com/umrover/mrover-drone/wiki/MacOS-Ubuntu-VM)
-
 [Development Software Bringup](https://github.com/umrover/mrover-drone/wiki/Full-Development-Bringup)
 
 [Networking between ROS2 computers](https://github.com/umrover/mrover-drone/wiki/Multiple-Machine-ROS2-Networking-over-Wired-Connection)
