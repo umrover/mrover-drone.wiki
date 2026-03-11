@@ -3,20 +3,26 @@
 * Li-ion battery
 * Drone 
 * 4x Props (2CW, 2CCW)
+* 2x M6 right-handed hex nuts
+* 2x M6 left-handed hex nuts
 
 #### Base station
 * Laptop
 * Laptop charger
 * Battery charger
 * Battery charger cable
-* Base Station radio antenna
+* RFD-900x US radio modem
+* 2x 5dBi 900MHz dipole antennas
 * Xbox controller
-* FPV Headset
-* Li-ion battery for FPV headset
-* FPV headset - battery cable
-* 4x FPV Antennas
 * Ethernet cable
 * Network switch
+* ElectrifyRC1200 VRX
+* 3.5dBi 1200MHz antenna
+* RCA Video capture card
+* 2x USB extension cords
+
+### Tools
+* M10 wrench
 
 ## 2. Pre-flight actions
 * Attach antennas to FPV headset.
