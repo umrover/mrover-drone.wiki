@@ -40,3 +40,9 @@
 * Select 'Position' flight mode.
 * When you see 'Ready to fly', click on the 'Ready to fly' text and click 'Arm'
 * After the propellers start spinning, you can go and fly!
+
+## 4. Software setup
+```
+ifconfig # Find IP
+ros2 launch drone_gs mavros.launch.py fcu_url:="udp://localhost:14555@35.3.247.114:14550"
+```
