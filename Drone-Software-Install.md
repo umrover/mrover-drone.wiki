@@ -3,7 +3,7 @@ Follow [these instructions](https://github.com/umrover/mrover-ros2/wiki/2.-Insta
 
 We still need more packages:
 ```
-sudo apt install ros-dev-tools net-tools
+sudo apt install ros-dev-tools net-tools v4l-utils ffmpeg
 ```
 ## Clone Drone Repository
 ```
