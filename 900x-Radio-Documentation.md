@@ -1,4 +1,4 @@
-# 900ux Radio Documentation
+# 900x Radio Documentation
 
 ## Links
 [Manufacturer Page](https://store.rfdesign.com.au/rfd-900x-modem/)
