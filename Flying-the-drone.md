@@ -24,11 +24,12 @@
 ### Tools
 * M10 wrench
 
-## 2. Pre-flight actions
-* Attach antennas to FPV headset.
+## 2. Pre-flight
+* Plug in video antenna on drone.
+* Plug in drone battery.
 * Plug in radio modem to laptop.
 * Open QGroundControl.
-* Plug in drone & FPV batteries.
+* Plug in drone & VRX batteries.
 * Drone GPS will flash blue, then red. Do not move the drone during this process.
 * Wait for GPS to turn green. It will appear in QGroundControl.
 * Calibrate sensors.
